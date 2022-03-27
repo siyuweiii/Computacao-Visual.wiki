@@ -1,1 +1,15 @@
-Welcome to the Computa-o-Visual wiki!
+
+***
+
+### **BLOG DA SIYU**
+
+
+***
+
+
+NOME > SIYU WEI
+
+TIA > 31965598
+
+CURSO > COMPUTAÇÃO VISUAL
+
